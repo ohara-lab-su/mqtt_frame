@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.1 (2026-12-22)
+
+- Exposed the installed distribution version through the package
+  `__version__` and `version.py`'s `version()`. Manage the version in
+  pyproject.toml.
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## 0.1.0 (experimental)
 
 - Pythonデバイスクラスの動的RPC公開とクライアントProxyを試作。
