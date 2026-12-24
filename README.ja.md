@@ -40,3 +40,7 @@ mqtt-frame-broker
 別の端末でサーバーとクライアントを起動します。起動スクリプト `python examples/start_broker.py` も使用できます。初期設定は `127.0.0.1:1883` で、ローカル開発用の認証なし接続です。外部公開しないでください。
 
 **プロトコル:** 同梱 Broker の aMQTT は MQTT 3.1.1 対応であり、MQTT 5.0 対応ではありません。そのためフレーム側も MQTT 3.1.1 を使用し、RPC の返信先と要求IDはメッセージ本文で管理します。
+
+## 作者
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
