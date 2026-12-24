@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.2 (2026-12-24)
+
+- bugfix
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.1 (2026-12-22)
 
 - Exposed the installed distribution version through the package
