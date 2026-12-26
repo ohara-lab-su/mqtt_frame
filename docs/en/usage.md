@@ -15,7 +15,7 @@ Both `paho-mqtt` and the Python broker `amqtt` are installed as standard depende
 python examples/start_broker.py
 ```
 
-This runs the bundled broker on `127.0.0.1:1883`. You can alternatively use `mqtt-frame-broker`, but do not run both at once. Stop it with Ctrl+C.
+The script calls `mqtt_frame.broker.main()` to start the bundled broker on `127.0.0.1:1883`. You can alternatively use `mqtt-frame-broker`, but do not run both at once. Stop it with Ctrl+C.
 
 ### Single-device RPC
 
