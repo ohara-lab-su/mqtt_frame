@@ -7,6 +7,11 @@
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Documentation-222222?logo=githubpages&logoColor=white)](https://ohara-lab-su.github.io/mqtt_frame/index.html)
 [![Ohara Lab](https://img.shields.io/badge/Ohara%20Lab-Home-4B5563?logo=homeassistant&logoColor=white)](https://ohara-lab-su.github.io/index.html)
 
+既存のPythonデバイスクラスを変更せず、MQTTで公開するための軽量通信フレームです。単一対象の透過型メソッド呼び出しと、独立したPub/Subを提供します。**テストフェーズです。MQTT Brokerを使用した最低限の動作テストは実施済みですが、追加検証が必要です。**
+
+特定の機器に操作を依頼して結果を受け取るときはメソッド呼び出しを使う。
+測定値を複数の購読者へ配信するときは、共通のトピックを使う。
+
 ```{toctree}
 :maxdepth: 2
 
@@ -14,8 +19,6 @@ usage
 design
 api
 ```
-
-既存のPythonデバイスクラスを変更せず、MQTTで公開するための軽量通信フレームです。単一対象の透過型メソッド呼び出しと、独立したPub/Subを提供します。**テストフェーズです。MQTT Brokerを使用した最低限の動作テストは実施済みですが、追加検証が必要です。**
 
 ## MQTT Broker の導入と起動
 
