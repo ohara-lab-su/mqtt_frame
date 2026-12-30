@@ -14,8 +14,12 @@ class GroupPublisher:
         return self
 
     def call(self, group: str, method: str, *args, **kwargs):
-        if not group or any(c in group for c in "/+#"):
-            raise ValueError("groupは単一のTopic要素で指定してください")
+        invalid_group = "groupは単一のTopic要素で指定してください"
+        if not group:
+            raise ValueError(invalid_group)
+        for character in "/+#":
+            if character in group:
+                raise ValueError(invalid_group)
         if not method or method.startswith("_"):
             raise ValueError("公開メソッド名を指定してください")
         topic = f"{self.namespace}/_groups/{group}/rpc/request"

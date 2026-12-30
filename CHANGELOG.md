@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.3 (2026-12-31)
+
+- Use explicit branching and iteration for MQTT topic validation, group
+  subscriptions, and reading response destinations. The topic comparison
+  covered 39 cases against v0.1.2.
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.2 (2026-12-24)
 
 - bugfix
