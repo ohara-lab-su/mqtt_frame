@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.5 (2026-12-31)
+
+- Reverted the changes remaining from v0.1.3 and v0.1.4. Topic validation,
+  group subscriptions and response routing now use the v0.1.2 implementation.
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.4 (2026-12-31)
 
 - Restore the v0.1.2 expression for selecting the default server client ID.
