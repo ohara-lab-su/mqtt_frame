@@ -2,7 +2,9 @@
 
 ## v0.1.5 (2026-12-31)
 
-- Reverted the changes remaining from v0.1.3 and v0.1.4. Topic validation,
+- Because numerous critical bugs were found in the changes made over the preceding
+  24 hours, this release reverts
+  the changes remaining from v0.1.3 and v0.1.4. Topic validation,
   group subscriptions and response routing now use the v0.1.2 implementation.
   <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
 
