@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.4 (2026-12-31)
+
+- Restore the v0.1.2 expression for selecting the default server client ID.
+  A supplied ID is used directly. An empty ID defaults to `server-<name>`.
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.3 (2026-12-31)
 
 - Use explicit branching and iteration for MQTT topic validation, group

@@ -10,9 +10,7 @@ class DeviceServer:
         for group in groups:
             group_topics.add(f"{namespace.strip(chr(47))}/_groups/{group}/rpc/request")
         self.group_topics = group_topics
-        if not client_id:
-            client_id = f"server-{name}"
-        self.connection = Connection(host, port, client_id=client_id)
+        self.connection = Connection(host, port, client_id=client_id or f"server-{name}")
         self.connection.add_handler(self._on_message)
 
     def start(self):
