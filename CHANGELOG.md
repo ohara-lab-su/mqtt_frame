@@ -6,6 +6,11 @@
   24 hours, this release reverts
   the changes remaining from v0.1.3 and v0.1.4. Topic validation,
   group subscriptions and response routing now use the v0.1.2 implementation.
+  [v0.1.4](https://github.com/ohara-lab-su/mqtt_frame/pull/15) restored only the client ID selection
+  changed in [v0.1.3](https://github.com/ohara-lab-su/mqtt_frame/pull/14). [v0.1.5](https://github.com/ohara-lab-su/mqtt_frame/pull/16)
+  reverted the remaining changes. Both earlier tags remain in place.
+  Compared with `main` just before v0.1.3, v0.1.5 differs only in the
+  version in `pyproject.toml` and this changelog.
   <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
 
 ## v0.1.4 (2026-12-31)
@@ -19,6 +24,8 @@
 - Use explicit branching and iteration for MQTT topic validation, group
   subscriptions, and reading response destinations. The topic comparison
   covered 39 cases against v0.1.2.
+  The server also switched to an explicit check for an empty client ID before
+  creating the connection. v0.1.4 reverted that change.
   <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
 
 ## v0.1.2 (2026-12-24)
